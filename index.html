@@ -59,15 +59,14 @@
       <div class="container">
         <h1 id="hero-title"><span>Smarter Solutions To Grow</span> Your Business Online</h1>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Enim animi perpiciatis sunt Explicabo autemnesciunt officiatotam vero deleniti maiores illo possimus accusantium nisi quos dolore reprehenderit praesentium ipsum ut.</p>
-        <form class="email-form" action="#visit">
+        <form class="email-form" action="#faq">
           <div class="email-field">
-            <label class="visually-hidden" for="visit-email">Correo para reservar visita</label>
-            <div class="input-wrapper">
-                <input id="visit-email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" aria-describedby="visit-error" >
-                <button class="button" type="submit">Reservar visita</button>
-            </div>
-            <span class="field-error" id="visit-error">Escribe un correo válido.</span>
+            <label class="visually-hidden" for="newsletter-email">Correo para el boletín</label>
+            <input id="newsletter-email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" aria-describedby="newsletter-error">
+            <span class="field-error" id="newsletter-error">Escribe un correo válido.</span>
           </div>
+          <button class="button" type="submit">Suscribirme</button>
+        </form>
         </form>
       </div>
     </section>
@@ -86,19 +85,23 @@
       <div>
         <p class="eyebrow">How it works</p>
         <h2 id="spaces-title">We Support Our Partner  All  Over  The World</h2>
-        <p class="intro">Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
+        <p class="intro">SaaS become a common delivery model for many business application, including office software, messaging software, payroll processing software, DBMS sotfware, management software</p>
       </div>
       <ul class="spaces-list">
         <li class="space-card">
-          <span class="space-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8m-4-4v4"/></svg></span>
+          <span class="space-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-activity" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M6 2a.5.5 0 0 1 .47.33L10 12.036l1.53-4.208A.5.5 0 0 1 12 7.5h3.5a.5.5 0 0 1 0 1h-3.15l-1.88 5.17a.5.5 0 0 1-.94 0L6 3.964 4.47 8.171A.5.5 0 0 1 4 8.5H.5a.5.5 0 0 1 0-1h3.15l1.88-5.17A.5.5 0 0 1 6 2"/>
+          </svg></span>
           <div><h3>Escritorio flexible</h3><p>Elige cualquier puesto libre y trabaja el día que quieras.</p></div>
         </li>
         <li class="space-card">
-          <span class="space-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="17" r="4"/><path d="m10 14 9-9 2 2m-5 1 2 2"/></svg></span>
+          <span class="space-icon" aria-hidden="true"><img class="about-image" src="assets/icons/icono-grafico-circular.svg"alt=""></span>
           <div><h3>Oficina privada</h3><p>Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p></div>
         </li>
         <li class="space-card">
-          <span class="space-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2m1-15a3 3 0 0 1 0 6m5 9v-2a4 4 0 0 0-3-4"/></svg></span>
+          <span class="space-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-command" viewBox="0 0 16 16">
+  <path d="M3.5 2A1.5 1.5 0 0 1 5 3.5V5H3.5a1.5 1.5 0 1 1 0-3M6 5V3.5A2.5 2.5 0 1 0 3.5 6H5v4H3.5A2.5 2.5 0 1 0 6 12.5V11h4v1.5a2.5 2.5 0 1 0 2.5-2.5H11V6h1.5A2.5 2.5 0 1 0 10 3.5V5zm4 1v4H6V6zm1-1V3.5A1.5 1.5 0 1 1 12.5 5zm0 6h1.5a1.5 1.5 0 1 1-1.5 1.5zm-6 0v1.5A1.5 1.5 0 1 1 3.5 11z"/>
+</svg></span>
           <div><h3>Salas de reunión</h3><p>Resérvalas por horas, con pantalla y videollamada listas.</p></div>
         </li>
       </ul>
@@ -106,69 +109,85 @@
 
     <section class="container section split faq" id="faq" aria-labelledby="faq-title">
       <div>
-        <h2 id="faq-title">Preguntas frecuentes</h2>
-        <details><summary>¿Puedo visitar antes de pagar?</summary><p>Sí. Reserva una visita gratis y trabaja un día completo con nosotros.</p></details>
-        <details><summary>¿Qué incluye la membresía?</summary><p>Internet, café, impresión básica, lockers y acceso a eventos de la comunidad.</p></details>
-        <details><summary>¿Puedo cambiar de plan?</summary><p>Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p></details>
+        <h2 id="faq-title">frequently asked questions</h2>
+        <details><summary>How do i sign up for  the project?</summary><p>Sí. Reserva una visita gratis y trabaja un día completo con nosotros.</p></details>
+        <details><summary>What thing that i should prepare before starting?</summary><p>Internet, café, impresión básica, lockers y acceso a eventos de la comunidad.</p></details>
+        <details><summary>Does my company need help for marketing advices?</summary><p>Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p></details>
       </div>
       <div class="newsletter">
-        <h3>¿Quieres conocer Altura?</h3>
-        <p>Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
+        <h3>How We Can Help You?</h3>
+        <p>Follow our newsletter. We  will regulary update our latest project and availability.</p>
         <form class="email-form" action="#faq">
           <div class="email-field">
             <label class="visually-hidden" for="newsletter-email">Correo para el boletín</label>
             <input id="newsletter-email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" aria-describedby="newsletter-error">
             <span class="field-error" id="newsletter-error">Escribe un correo válido.</span>
           </div>
-          <button class="button" type="submit">Suscribirme</button>
+          <button class="button" type="submit">Signup</button>
         </form>
       </div>
     </section>
 
     <section class="container section testimonials" id="testimonials" aria-labelledby="testimonials-title">
-      <p class="eyebrow">Opiniones</p>
-      <h2 id="testimonials-title">Lo que dice nuestra comunidad</h2>
+      <p class="eyebrow">Testimonials</p>
+      <h2 id="testimonials-title">What Our Client Said About Us</h2>
       <div class="testimonial-list">
         <article class="testimonial-card" id="testimonial-1" tabindex="-1">
-          <header><span class="avatar" aria-hidden="true">LM</span><div><h3>Laura Mejía</h3><p>Diseñadora freelance</p></div></header>
-          <blockquote>“Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.”</blockquote>
+          <header><span class="avatar" aria-hidden="true"><img src="img/Amelia.png" alt="Amelia Joseph"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
+          <blockquote>My vision came alive effortlessly. Their blend of casual and profesional approach made the process a breeze. Creativity flowed, and the results were beyond my expectations.</blockquote>
         </article>
         <article class="testimonial-card" id="testimonial-2" tabindex="-1">
-          <header><span class="avatar" aria-hidden="true">AC</span><div><h3>Andrés Cardona</h3><p>CEO de una startup</p></div></header>
-          <blockquote>“Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros.”</blockquote>
+          <header><span class="avatar" aria-hidden="true"><img src="img/jacob.png" alt="Jacob Joshua"></span><div><h3>Jacob Joshua</h3><p>Chief Manager</p></div></header>
+          <blockquote>I found the digital experience I needed. Their creative professional balance exceeded expectations. Friendly interactions, excepcional outcomes. For digital enchantment it's got to be Embrance!</blockquote>
         </article>
         <article class="testimonial-card" id="testimonial-3" tabindex="-1">
-          <header><span class="avatar" aria-hidden="true">SR</span><div><h3>Sofía Rendón</h3><p>Desarrolladora remota</p></div></header>
-          <blockquote>“Encontré una comunidad increíble. Ya no trabajo sola desde la casa.”</blockquote>
+          <header><span class="avatar" aria-hidden="true"><img src="img/joshua.png" alt="Jacob Joshua"></span><div><h3>Sarah Johnson</h3><p>Chief Manager</p></div></header>
+          <blockquote>Embrance has transformed the way we do business. Their innovative approach style, They're commitment to excellence, artistry meets strategy thrillingly. And their dedication to excellence are unmatched. The results they've achieved!</blockquote>
+        </article>
+        <article class="testimonial-card" id="testimonial-1" tabindex="-1">
+          <header><span class="avatar" aria-hidden="true"><img src="img/Amelia.png" alt="Amelia Joseph"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
+          <blockquote>My vision came alive effortlessly. Their blend of casual and profesional approach made the process a breeze. Creativity flowed, and the results were beyond my expectations.</blockquote>
+        </article>
+        <article class="testimonial-card" id="testimonial-1" tabindex="-1">
+          <header><span class="avatar" aria-hidden="true"><img src="img/Amelia.png" alt="Amelia Joseph"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
+          <blockquote>My vision came alive effortlessly. Their blend of casual and profesional approach made the process a breeze. Creativity flowed, and the results were beyond my expectations.</blockquote>
+        </article>
+        <article class="testimonial-card" id="testimonial-1" tabindex="-1">
+          <header><span class="avatar" aria-hidden="true"><img src="img/Amelia.png" alt="Amelia Joseph"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
+          <blockquote>My vision came alive effortlessly. Their blend of casual and profesional approach made the process a breeze. Creativity flowed, and the results were beyond my expectations.</blockquote>
+        </article>
+        <article class="testimonial-card" id="testimonial-1" tabindex="-1">
+          <header><span class="avatar" aria-hidden="true"><img src="img/Amelia.png" alt="Amelia Joseph"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
+          <blockquote>My vision came alive effortlessly. Their blend of casual and profesional approach made the process a breeze. Creativity flowed, and the results were beyond my expectations.</blockquote>
         </article>
       </div>
       <nav class="testimonial-nav" aria-label="Elegir opinión">
-        <a href="#testimonial-1" aria-label="Opinión de Laura Mejía">1</a>
-        <a href="#testimonial-2" aria-label="Opinión de Andrés Cardona">2</a>
-        <a href="#testimonial-3" aria-label="Opinión de Sofía Rendón">3</a>
+        <a href="#testimonial-1" aria-label="Opinión of Amelia Joseph">1</a>
+        <a href="#testimonial-2" aria-label="Opinión of Jacob Joshua">2</a>
+        <a href="#testimonial-3" aria-label="Opinión of Jacob Joshua">3</a>
       </nav>
     </section>
 
     <section class="container section pricing" id="pricing" aria-labelledby="pricing-title">
-      <header><p class="eyebrow">Precios</p><h2 id="pricing-title">Elige el plan que se ajusta a ti</h2></header>
+      <header><p class="eyebrow">Pricing</p><h2 id="pricing-title">Choose the chief manager that suits you</h2></header>
       <div class="pricing-list">
         <article class="price-card">
-          <h3>Flexible</h3>
-          <p class="price">$350.000 <span>COP / mes</span></p>
-          <ul><li>10 días al mes</li><li>Internet y café incluidos</li><li>Acceso a las 3 sedes</li></ul>
-          <a class="button button-outline" href="#faq" aria-label="Quiero este plan: Flexible">Quiero este plan</a>
-        </article>
-        <article class="price-card featured">
-          <h3>Equipo <span class="price-badge">Más elegido</span></h3>
-          <p class="price">$1.200.000 <span>COP / mes</span></p>
-          <ul><li>Oficina privada para 4 personas</li><li>10 horas de sala de reunión</li><li>Dirección comercial</li></ul>
-          <a class="button button-dark" href="#faq" aria-label="Quiero este plan: Equipo">Quiero este plan</a>
+          <h3>Chief Manager</h3>
+          <p class="price">$3.500.000 <span>COP / mes</span></p>
+          <ul><li>30 days a month</li><li>work from home</li></ul>
+          <a class="button button-outline" href="#faq" aria-label="I want this chief manager: Flexible">Learn more</a>
         </article>
         <article class="price-card">
-          <h3>Empresa</h3>
-          <p class="price">$2.500.000 <span>COP / mes</span></p>
-          <ul><li>Piso privado para 10 personas</li><li>Salas de reunión ilimitadas</li><li>Soporte prioritario</li></ul>
-          <a class="button button-outline" href="#faq" aria-label="Quiero este plan: Empresa">Quiero este plan</a>
+          <h3>Chief Manager</h3>
+          <p class="price">$3.500.000 <span>COP / mes</span></p>
+          <ul><li>30 days a month</li><li>work from home</li></ul>
+          <a class="button button-outline" href="#faq" aria-label="I want this chief manager: Flexible">Learn more</a>
+        </article>
+        <article class="price-card">
+          <h3>Chief Manager</h3>
+          <p class="price">$3.500.000 <span>COP / mes</span></p>
+          <ul><li>30 days a month</li><li>work from home</li></ul>
+          <a class="button button-outline" href="#faq" aria-label="I want this chief manager: Flexible">Learn more</a>
         </article>
       </div>
     </section>
@@ -177,7 +196,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© 2026 Altura Cowork. Todos los derechos reservados.</p>
-      <nav aria-label="Pie de página"><a href="#about">Nosotros</a><a href="#spaces">Espacios</a><a href="#testimonials">Opiniones</a><a href="#home">Volver arriba ↑</a></nav>
+      <nav aria-label="Pie de página"><a href="#about">About Us</a><a href="#spaces">How it works</a><a href="#testimonials">testimonials</a><a href="#home">Back to top ↑</a></nav>
     </div>
   </footer>
 </body>
