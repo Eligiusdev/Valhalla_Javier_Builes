@@ -64,17 +64,42 @@ section, .testimonial-card { scroll-margin-top: 1rem; }
     repeating-linear-gradient(135deg, transparent 0 47px, rgb(255 179 71 / .065) 48px, transparent 49px);
 }
 .hero h1 { max-width: 14em; margin-inline: auto; font-size: clamp(2.15rem, 4.6vw, 4.15rem); font-weight: 700; letter-spacing: -.035em; }
-.hero h1 span { color: gba(128, 247, 172, 0.422), transparent 60% }
+.hero h1 span { color: var(--color-accent); }
 .hero p { max-width: 35rem; margin: 1.4rem auto 0; font-size: .95rem; }
-.email-form { position: relative; display: flex; flex-direction: column; gap: .65rem; }
-.hero .email-form { max-width: 28rem; margin: 2rem auto 0; }
+.email-form {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .25rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background: var(--color-bg);
+  transition: border-color .18s;
+}
+.email-form:focus-within { border-color: var(--color-accent); }
 .email-field { flex: 1; min-width: 0; }
-.email-field input { width: 100%; min-height: 44px; padding: .5rem 1.05rem; border-radius: var(--radius-pill); border: 1px solid var(--color-line); background: var(--color-bg); color: var(--color-text); font-size: .96rem; }
-.email-field input::placeholder { color: var(--color-muted); opacity: 1; }
+.email-field input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  outline: none;
+}
+.email-form .button { flex-shrink: 0; }
+
 .input-wrapper { position: relative; display: flex; align-items: center; gap: .65rem; }
 .input-wrapper input { width: 100%; padding: 12px 145px 12 px 14px; boxing-sizing: border-box; border: 1px solid #D6F98A; border-radius: 8px;}
 .input-wrapper button { flex-shrink: 0; }
-.field-error { display: none; margin: .3rem 0 0 .6rem; color: var(--color-error); text-align: left; font-size: .79rem; }
+.field-error {
+  position: absolute;
+  top: calc(100% + .35rem);
+  left: 1rem;
+  margin: 0;
+}
+.email-form:has(input:user-invalid) { border-color: var(--color-error); }
 .email-field input:user-invalid { border-color: var(--color-error); }
 .email-field input:user-invalid + .field-error { display: block; }
 
@@ -161,6 +186,39 @@ section, .testimonial-card { scroll-margin-top: 1rem; }
 .site-footer p, .site-footer a { font-size: .78rem; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 
+.space-card,
+.testimonial-card,
+.price-card {
+  transition: background-color .2s, color .2s;
+}
+@media (hover: hover) {
+  .space-card:hover,
+  .testimonial-card:hover,
+  .price-card:hover,
+  .space-card:focus-within,
+  .testimonial-card:focus-within,
+  .price-card:focus-within {
+    background: var(--color-accent);
+  }
+
+  /* textos oscuros sobre lima */
+  :is(.space-card, .testimonial-card, .price-card):is(:hover, :focus-within)
+    :is(h3, p, blockquote, ul, .price span) {
+    color: var(--color-on-accent);
+  }
+
+  /* íconos y avatares invertidos */
+  :is(.space-card, .testimonial-card):is(:hover, :focus-within) :is(.space-icon, .avatar) {
+    background: var(--color-on-accent);
+    color: var(--color-accent);
+  }
+
+  /* botón outline de precios */
+  .price-card:hover .button-outline {
+    border-color: var(--color-on-accent);
+    color: var(--color-on-accent);
+  }
+}
 @media (min-width: 768px) {
   .container { width: min(80%, var(--page-width)); }
   .header-inner { min-height: 4.5rem; }

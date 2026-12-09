@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Escritorios flexibles, oficinas privadas y salas de reunión en Medellín. Conoce las sedes y planes de Altura Cowork.">
-  <title>Valhalla | Software</title>
+  <meta name="description" content="Valhalla audita la calidad y la seguridad del software de pymes latinoamericanas desde Medellín.">
+  <title>Valhalla | Auditoría de software</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=2">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -38,38 +38,52 @@
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
   <header class="site-header" id="home">
-    <div class="container header-inner">
-      <a class="brand" href="#home">Valhalla <span>software</span></a>
-      <nav class="desktop-nav" aria-label="Navegación principal">
-        <a href="#home">HOME</a><a href="#about">About Us</a><a href="#spaces">Service</a>
-        <a href="#faq">Preguntas</a><a href="#testimonials">Testimonials</a><a href="#pricing">Precios</a>
+  <div class="container header-inner">
+    <a class="brand" href="#home">Valhalla</a>
+
+    <nav class="desktop-nav" aria-label="Principal">
+      <a href="#home">Inicio</a>
+      <a href="#about">Nosotros</a>
+      <a href="#services">Servicios</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#testimonials">Testimonios</a>
+      <a href="#pricing">Precios</a>
+    </nav>
+
+    <details class="mobile-menu">
+      <summary><span aria-hidden="true">☰</span> Menú</summary>
+      <nav class="mobile-nav" aria-label="Principal móvil">
+        <a href="#home">Inicio</a>
+        <a href="#about">Nosotros</a>
+        <a href="#services">Servicios</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#testimonials">Testimonios</a>
+        <a href="#pricing">Precios</a>
       </nav>
-      <details class="mobile-menu">
-        <summary><span aria-hidden="true">☰</span> Menú</summary>
-        <nav class="mobile-nav" aria-label="Navegación principal">
-          <a href="#home">HOME</a><a href="#about">About Us</a><a href="#spaces">Service</a>
-          <a href="#faq">Preguntas</a><a href="#testimonials">Testimonials</a><a href="#pricing">Pricing</a>
-        </nav>
-      </details>
-    </div>
-  </header>
+    </details>
+  </div>
+</header>
 
   <main id="main">
-    <section class="hero" id="visit" aria-labelledby="hero-title">
-      <div class="container">
-        <h1 id="hero-title"><span>Smarter Solutions To Grow</span> Your Business Online</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Enim animi perpiciatis sunt Explicabo autemnesciunt officiatotam vero deleniti maiores illo possimus accusantium nisi quos dolore reprehenderit praesentium ipsum ut.</p>
-        <form class="email-form" action="#faq">
-          <div class="email-field">
-            <label class="visually-hidden" for="newsletter-email">Correo para el boletín</label>
-            <input id="newsletter-email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" aria-describedby="newsletter-error">
-            <span class="field-error" id="newsletter-error">Escribe un correo válido.</span>
-          </div>
-          <button class="button" type="submit">Suscribirme</button>
-        </form>
-        </form>
+   <section class="hero" aria-labelledby="hero-title">
+  <div class="container">
+    <h1 id="hero-title">
+      <span>Soluciones inteligentes para hacer crecer</span> tu negocio en línea
+    </h1>
+    <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+
+    <form class="email-form" action="#faq">
+      <div class="email-field">
+        <label class="visually-hidden" for="hero-email">Correo electrónico</label>
+        <input id="hero-email" name="email" type="email" required
+               autocomplete="email" placeholder="tucorreo@ejemplo.com"
+               aria-describedby="hero-email-error">
+        <span class="field-error" id="hero-email-error">Escribe un correo válido.</span>
       </div>
-    </section>
+      <button class="button" type="submit">Suscribirme</button>
+    </form>
+  </div>
+</section>
 
     <section class="container section split about" id="about" aria-labelledby="about-title">
       <div>
@@ -133,26 +147,26 @@
       <h2 id="testimonials-title">What Our Client Said About Us</h2>
       <div class="testimonial-list">
         <article class="testimonial-card" id="testimonial-1" tabindex="-1">
-          <header><span class="avatar" aria-hidden="true"><img src="img/Amelia.png" alt="Amelia Joseph"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
+          <header><span class="avatar" aria-hidden="true"><img src="assets/img/Amelia.png" alt="Amelia Joseph" style="border-radius: 50%;"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
           <blockquote>My vision came alive effortlessly. Their blend of casual and profesional approach made the process a breeze. Creativity flowed, and the results were beyond my expectations.</blockquote>
         </article>
         <article class="testimonial-card" id="testimonial-2" tabindex="-1">
-          <header><span class="avatar" aria-hidden="true"><img src="img/jacob.png" alt="Jacob Joshua"></span><div><h3>Jacob Joshua</h3><p>Chief Manager</p></div></header>
+          <header><span class="avatar" aria-hidden="true"><img src="assets/img/jacob.png" alt="Jacob Joshua" style="border-radius: 50%;"></span><div><h3>Jacob Joshua</h3><p>Chief Manager</p></div></header>
           <blockquote>I found the digital experience I needed. Their creative professional balance exceeded expectations. Friendly interactions, excepcional outcomes. For digital enchantment it's got to be Embrance!</blockquote>
         </article>
         <article class="testimonial-card" id="testimonial-3" tabindex="-1">
-          <header><span class="avatar" aria-hidden="true"><img src="img/joshua.png" alt="Jacob Joshua"></span><div><h3>Sarah Johnson</h3><p>Chief Manager</p></div></header>
+          <header><span class="avatar" aria-hidden="true"><img src="assets/img/joshua.png" alt="Jacob Joshua" style="border-radius: 50%;"></span><div><h3>Sarah Johnson</h3><p>Chief Manager</p></div></header>
           <blockquote>Embrance has transformed the way we do business. Their innovative approach style, They're commitment to excellence, artistry meets strategy thrillingly. And their dedication to excellence are unmatched. The results they've achieved!</blockquote>
         </article>
         <article class="testimonial-card" id="testimonial-1" tabindex="-1">
-          <header><span class="avatar" aria-hidden="true"><img src="img/Amelia.png" alt="Amelia Joseph"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
+          <header><span class="avatar" aria-hidden="true"><img src="assets/img/Amelia.png" alt="Amelia Joseph" style="border-radius: 50%;"></span><div><h3>Amelia Joseph</h3><p>Chief Manager</p></div></header>
           <blockquote>My vision came alive effortlessly. Their blend of casual and profesional approach made the process a breeze. Creativity flowed, and the results were beyond my expectations.</blockquote>
         </article>
       </div>
-      <nav class="testimonial-nav" aria-label="Elegir opinión">
-        <a href="#testimonial-1" aria-label="Opinión of Amelia Joseph">1</a>
-        <a href="#testimonial-2" aria-label="Opinión of Jacob Joshua">2</a>
-        <a href="#testimonial-3" aria-label="Opinión of Jacob Joshua">3</a>
+      <nav class="testimonial-nav" aria-label="Elegir testimonio">
+  <a href="#testimonial-1" aria-label="Ver testimonio de Amelia Ortiz">1</a>
+  <a href="#testimonial-2" aria-label="Ver testimonio de Jacobo Restrepo">2</a>
+  <a href="#testimonial-3" aria-label="Ver testimonio de Mariana Quintero">3</a>
       </nav>
     </section>
 
@@ -182,10 +196,15 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 Altura Cowork. Todos los derechos reservados.</p>
-      <nav aria-label="Pie de página"><a href="#about">About Us</a><a href="#spaces">How it works</a><a href="#testimonials">testimonials</a><a href="#home">Back to top ↑</a></nav>
-    </div>
-  </footer>
+  <div class="container footer-inner">
+    <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+    <nav aria-label="Pie de página">
+      <a href="#about">Nosotros</a>
+      <a href="#services">Servicios</a>
+      <a href="#testimonials">Testimonios</a>
+      <a href="#home">Volver arriba ↑</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
