@@ -21,9 +21,13 @@
 
 ### Validador W3C
 
-Captura del informe de Nu Html Checker para una versión anterior. Debe actualizarse después de validar la versión actual.
+Captura de Nu Html Checker (vnu 26.12.10) validando el HTML de esta entrega. El reporte indica que el documento valida según los esquemas especificados, sin errores ni avisos.
 
-![Informe del validador W3C para el sitio publicado](assets/screenshots/w3c-validator.png)
+![Informe de Nu Html Checker para index.html](assets/screenshots/w3c-validator.png)
+
+## Integración mediante Pull Request
+
+- [Pull Request de corrección y documentación](https://github.com/Eligiusdev/Valhalla_Javier_Builes/pull/1)
 
 ## Decisiones técnicas
 
