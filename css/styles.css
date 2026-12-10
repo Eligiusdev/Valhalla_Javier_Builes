@@ -141,8 +141,6 @@ section, .testimonial-card { scroll-margin-top: 1rem; }
 .testimonial-nav a:hover { box-shadow: inset 0 0 0 1px var(--color-accent); }
 
 .testimonial-card:target,
-.testimonial-list:not(:has(.testimonial-card:target)) .testimonial-card:first-child,
-.testimonials:not(:has(.testimonial-card:target)) .testimonial-nav a:first-child,
 .testimonials:has(.testimonial-card:target:nth-child(1)) .testimonial-nav a:nth-child(1),
 .testimonials:has(.testimonial-card:target:nth-child(2)) .testimonial-nav a:nth-child(2),
 .testimonials:has(.testimonial-card:target:nth-child(3)) .testimonial-nav a:nth-child(3) {
@@ -150,13 +148,11 @@ section, .testimonial-card { scroll-margin-top: 1rem; }
   color: var(--color-on-accent);
 }
 
-.testimonial-card:target :is(p, blockquote),
-.testimonial-list:not(:has(.testimonial-card:target)) .testimonial-card:first-child :is(p, blockquote) {
+.testimonial-card:target :is(p, blockquote) {
   color: var(--color-on-accent);
 }
 
-.testimonial-card:target .avatar,
-.testimonial-list:not(:has(.testimonial-card:target)) .testimonial-card:first-child .avatar {
+.testimonial-card:target .avatar {
   background: var(--color-on-accent);
   color: var(--color-accent);
 }
